@@ -1082,6 +1082,11 @@ Diskutovaná je zejména míra centralizace rozhodování u Ministerstva zdravot
 
 **Praktické dopady pro adresáty.** Pro fyzické osoby znamená § 69 povinnost podřídit se plošným omezením (odst. 1 písm. b), g), h)) bez individuálního rozhodnutí – legitimace k vynucení plyne přímo z vydaného opatření. Pro podnikatele jde zejména o zásahy do provozu (uzavření provozoven, omezení výroby a prodeje, omezení dopravy) s přímým ekonomickým dopadem, u nichž se v praxi řešila i otázka náhrady škody způsobené krizovými opatřeními podle zvláštních předpisů. Pro orgány veřejné moci (včetně zaměstnavatelů ve služebním poměru, srov. písm. i)) vzniká povinnost organizačně přizpůsobit výkon práce/služby (nařízení práce na dálku). Adresáti by měli věnovat pozornost tomu, jakou formu opatření nabylo, kdo je vydal, jaké je jeho časové a územní vymezení a jaké je jeho odůvodnění – tyto parametry určují jak rozsah povinnosti se podřídit, tak možnosti právní obrany.
 
+**Judikatura (z místních zdrojů):**
+
+- *NS* [30 Cdo 1101/2024](https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/89A1703A6281598AC1258C140052AF59?openDocument) — 13. 11. 2024, kat. A
+  > „Mimořádná opatření vydaná Ministerstvem zdravotnictví dle § 69 zákona č. 258/2000 Sb., o ochraně veřejného zdraví, v době krizového stavu za účelem řešení krizové situace, příp. odstranění jejích následků, představují krizová opatření vydaná dle § 9 odst. 4 písm. b) zákona č. 240/2000 Sb., krizového zákona, a za škodu způsobenou jejich prováděním odpovídá stát dle § 36 odst. 1 krizového zákona"
+
 #### F. Kazuistika
 
 **1. Modelová situace.** V důsledku rychlého nárůstu případů nového respiračního infekčního onemocnění vydá Ministerstvo zdravotnictví mimořádné opatření nařizující povinné nošení ochranných prostředků dýchacích cest ve vnitřních prostorách provozoven a omezující kapacitu hromadných akcí na území celého státu na dobu jednoho měsíce.

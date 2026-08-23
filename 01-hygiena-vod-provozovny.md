@@ -2845,6 +2845,13 @@ Zákon ukládá tři okruhy povinností: (a) zařazení do třídy a označení 
 
 **Výklad:**
 
+**Judikatura (z místních zdrojů):**
+
+- *NS* [21 Cdo 2400/2014](https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/E34E0DD4913D15B0C1257F8C0030DBE3?openDocument) — 20. 1. 2016, kat. A
+  > „Podmínkou pro převedení zaměstnance na jinou vhodnou práci pro dosažení nejvyšší přípustné expozice [§ 41 odst. 1 písm. b) zák. práce] není, aby neschopnost k výkonu dosavadní práce byla vyslovena lékařským posudkem. Krajské hygienické stanici nepřísluší rozhodovat o tom, jakou práci může zaměstnanec po dosažení nejvyšší přípustné expozice vykonávat"
+- *NS* [21 Cdo 2989/2005](https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/F637EBCB3A8025D9C1257A4E006574DE?openDocument) — 9. 2. 2006, kat. A
+  > „Bylo-li ke společnému řízení spojeno více věcí, u kterých se sazba odměny určuje podle § 17 odst. 1 písm. a) vyhlášky č. 484/2000 Sb. ve znění pozdějších předpisů, a rozhodl-li dovolací soud v jedné z těchto věcí o odmítnutí dovolání, projeví se snížení sazby odměny podle ustanovení § 14 odst. 1 uvedené vyhlášky tak, že z celkové odměny se na polovinu krátí část, která odpovídá poměru předmětu řízení ve věci, v níž bylo dovolání odmítnuto, k celkovému součtu předmětů řízení.*)"
+
 #### Systém čtyř kategorií a rozdělení pravomoci
 
 § 37 zavádí páteřní institut ochrany zdraví při práci — kategorizaci prací podle míry rizikovosti faktorů pracovních podmínek (fyzikálních, chemických, biologických, fyzické zátěže, psychické zátěže apod.) do čtyř kategorií. Kategorie 1 a 2 jsou v zásadě bezproblémové (kategorii 1 zaměstnavatel nikam neoznamuje, jde o zbytkovou kategorii; kategorii 2 pouze oznamuje), kategorie 3 a 4 vyžadují rozhodnutí orgánu ochrany veřejného zdraví — zde se projevuje dozorová a rozhodovací pravomoc orgánu, nikoli pouhá evidenční funkce.
@@ -2935,6 +2942,11 @@ Odstavec 3 ukládá zaměstnavateli zvláštní povinnost reagovat na uznání n
 > (4) Limitní hodnoty ukazatelů biologických expozičních testů a podmínky jejich provedení upraví prováděcí právní předpis.
 
 **Výklad:**
+
+**Judikatura (z místních zdrojů):**
+
+- *NS* [21 Cdo 2989/2005](https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/F637EBCB3A8025D9C1257A4E006574DE?openDocument) — 9. 2. 2006, kat. A
+  > „Bylo-li ke společnému řízení spojeno více věcí, u kterých se sazba odměny určuje podle § 17 odst. 1 písm. a) vyhlášky č. 484/2000 Sb. ve znění pozdějších předpisů, a rozhodl-li dovolací soud v jedné z těchto věcí o odmítnutí dovolání, projeví se snížení sazby odměny podle ustanovení § 14 odst. 1 uvedené vyhlášky tak, že z celkové odměny se na polovinu krátí část, která odpovídá poměru předmětu řízení ve věci, v níž bylo dovolání odmítnuto, k celkovému součtu předmětů řízení.*)"
 
 #### Vymezení rizikové práce a vztah ke kategorizaci
 

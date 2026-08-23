@@ -746,6 +746,11 @@ Dnes je ustanovení relevantní zejména při posuzování, zda konkrétní stav
 
 Ustanovení je dnes významné především v oblasti nemocí z povolání a odškodňování zaměstnanců, kde se často zpětně zjišťuje, do jaké kategorie byla konkrétní práce v rozhodném období zařazena a od kdy platilo nové rozhodnutí namísto starého rozhodnutí o rizikové práci.
 
+**Judikatura (z místních zdrojů):**
+
+- *NS* [21 Cdo 2989/2005](https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/F637EBCB3A8025D9C1257A4E006574DE?openDocument) — 9. 2. 2006, kat. A
+  > „Bylo-li ke společnému řízení spojeno více věcí, u kterých se sazba odměny určuje podle § 17 odst. 1 písm. a) vyhlášky č. 484/2000 Sb. ve znění pozdějších předpisů, a rozhodl-li dovolací soud v jedné z těchto věcí o odmítnutí dovolání, projeví se snížení sazby odměny podle ustanovení § 14 odst. 1 uvedené vyhlášky tak, že z celkové odměny se na polovinu krátí část, která odpovídá poměru předmětu řízení ve věci, v níž bylo dovolání odmítnuto, k celkovému součtu předmětů řízení.*)"
+
 #### F. Kazuistika
 
 **1. Modelová situace.** V řízení o odškodnění nemoci z povolání, která se u zaměstnance projevila po letech expozice, je sporné, zda byla jeho práce v období 2001–2003 zařazena do třetí, nebo čtvrté kategorie, a od kterého data platilo nové rozhodnutí namísto staršího rozhodnutí o rizikové práci z 90. let.

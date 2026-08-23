@@ -828,6 +828,11 @@ Výrobce detergentu oznamuje Ministerstvu zdravotnictví uvedení nového deterg
 
 Ministerstvo zdravotnictví je ústředním orgánem státní správy v ochraně a podpoře veřejného zdraví a vrcholem soustavy orgánů ochrany veřejného zdraví. § 80 vymezuje jeho úkoly a oprávnění v několika tematických okruzích.
 
+**Judikatura (z místních zdrojů):**
+
+- *NS* [30 Cdo 414/2023](https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/6A6778681E3B5C87C12589F000180221?openDocument) — 21. 4. 2023, kat. A
+  > „Mimořádná opatření vydaná Ministerstvem zdravotnictví v souvislosti s epidemií COVID-19 dle § 2 odst. 1 zákona č. 94/2021 Sb. nebo dle § 80 odst. 1 písm. g) zákona č. 258/2000 Sb. jako opatření obecné povahy představují rozhodnutí ve smyslu zákona č. 82/1998 Sb. Za účastníka řízení ve smyslu § 7 odst. 1 zákona č. 82/1998 Sb. je třeba považovat osobu, která sice nemohla být účastníkem řízení o vydání mimořádného opatření Ministerstvem zdravotnictví v souvislosti s epidemií COVID-19, které je vydáváno bez řízení, ale nezákonným mimořádným opatřením bylo o jejích právech a povinnostech rozhodováno a současně v zákonem stanovené lhůtě využila možnost podat žalobu na zrušení mimořádného opatření pro nezákonnost"
+
 #### Řízení soustavy orgánů ochrany veřejného zdraví (odst. 1 písm. a) až c), k), odst. 3)
 
 Ministerstvo řídí a kontroluje výkon státní správy v ochraně a podpoře veřejného zdraví, odpovídá za tvorbu národní politiky ochrany veřejného zdraví (jednou za 5 let hodnotí zdravotní stav obyvatelstva), řídí a kontroluje krajské hygienické stanice a rozhoduje o opravných prostředcích proti jejich rozhodnutím — je tedy jejich odvolacím orgánem. Zvláštní postavení má usměrňování výkonu státní správy prováděné Ministerstvem obrany a Ministerstvem vnitra (§ 83), která vykonávají ochranu veřejného zdraví ve vlastní, oddělené soustavě. Pro výkon státního zdravotního dozoru je ministerstvo dále oprávněno stanovit orgánům ochrany veřejného zdraví (§ 78 odst. 1 písm. b) a c)) rozsah a četnost kontrol a konkretizovat kontrolní postupy a přezkoumává kontrolní plány sestavené krajskými hygienickými stanicemi.
